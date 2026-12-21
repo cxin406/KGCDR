@@ -1,0 +1,18 @@
+# Reference settings used by scripts/run_pair_level_cv.py.
+n_epoch: 200
+batch_size: 32
+n_layer: 2
+lr: 0.004
+l2_weight: 0.0001
+dim: 64
+drug_triple_set_size: 40
+drug_potential_triple_set_size: 128
+cell_origin_triple_set_size: 40
+cell_triple_set_size: 128
+agg: concat
+use_cuda: true
+random_flag: false
+numpy_seed: 304
+torch_seed: 2018
+cv_folds: 5
+cv_random_state: 42

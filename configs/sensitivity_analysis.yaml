@@ -1,0 +1,16 @@
+# Reference settings used by scripts/run_sensitivity_analysis.py.
+n_epoch: 200
+batch_size: 32
+n_layer_values: [1, 2, 3]
+lr: 0.004
+l2_weight: 0.0001
+dim: 64
+drug_triple_set_size: 40
+drug_potential_triple_set_size: 128
+cell_origin_triple_set_size: 40
+cell_triple_set_size: 128
+agg: concat
+use_cuda: false
+random_flag: false
+cv_folds: 5
+cv_random_state: 42

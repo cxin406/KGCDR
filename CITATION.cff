@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use KGCDR, please cite the associated manuscript and this software archive."
+title: "KGCDR: Knowledge-Aware Multi-View Learning for Cancer Drug Response Prediction"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Ge
+  - family-names: Chen
+    given-names: Xin
+  - family-names: Si
+    given-names: Qiqi
+  - family-names: Xu
+    given-names: Mengna
+  - family-names: Zhou
+    given-names: Junhao
+  - family-names: Luo
+    given-names: Huimin
+  - family-names: Wang
+    given-names: Jianlin
+    orcid: "https://orcid.org/0000-0002-3559-3331"
+year: 2026
+license: MIT
